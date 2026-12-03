@@ -4,9 +4,14 @@
 
 [简体中文](README.md) | **English**
 
-An all-in-one Agent Skill purpose-built for **commercial serialized long-form webnovels (50k–2M+ words)** across **Fanqie Novel, Qidian, Qimao, JJWXC, and Ciweimao**. Distills Fanqie's official 12-lesson craft framework against stiff prose (`反文风呆板`) and mid-serial derailment (`长篇防崩文`), covering commercial packaging, one-page lightweight worldbuilding & anti-inflation power ladders, 3D cast & conflict networks, Golden-3-Chapters voice calibration, rolling 5–10 chapter stage outlines, a lean 4-ledger continuity workbench, pre-submission A/B diagnostics, 100k–200k word "error notebook" forward-patching reviews, and ranged clean DOCX/TXT & submission checklist exports. Current version: **v1.0.0**.
+An all-in-one Agent Skill purpose-built for **commercial serialized long-form webnovels (50k–2M+ words)** across **Fanqie Novel, Qidian, Qimao, JJWXC, and Ciweimao**. Distills Fanqie's official 12-lesson craft framework against stiff prose (`反文风呆板`) and mid-serial derailment (`长篇防崩文`), covering commercial packaging, one-page lightweight worldbuilding & anti-inflation power ladders, 3D cast & conflict networks, Golden-3-Chapters voice calibration, rolling 5–10 chapter stage outlines, a lean 4-ledger continuity workbench, pre-submission A/B diagnostics, 100k–200k word "error notebook" forward-patching reviews, and ranged clean DOCX/TXT & submission checklist exports. Current version: **v1.2.0**.
 
 By default, the skill writes in **Simplified Chinese (`简体中文`)** with full-width quotes `“”` (automatically switching to corner quotes `「」` when targeting Zhihu Yanyan).
+
+## What's New in v1.2.0
+- Relaxed heavy mechanical prose quotas for long-form serial writing, explicitly supporting natural idioms/four-character phrases while advising against bloated pre-modifiers and overlong multi-comma chains.
+- Added `bloated_modifier_chain` and `overlong_comma_chain` advisory checks in `lint_long_webnovel.py` and UTF-8 stdio safety across all scripts.
+- Added optional lightweight `references/review-standards.md` with zero forced subagent/Swarm orchestration constraints.
 
 ## Key Capabilities
 

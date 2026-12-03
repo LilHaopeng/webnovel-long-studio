@@ -2,7 +2,7 @@
 name: webnovel-long-studio
 description: 专为 5 万–200 万字+ 商业连载长篇/中长篇网文（番茄、起点、七猫、晋江、刺猬猫）设计的一体化创作工作室，内化番茄官方 12 课反「文风呆板」与长篇防崩文体系。涵盖立项包装、一页轻世界观与防通胀升级卡、立体角色与冲突网、黄金三章原声定调、5–10 章滚动阶段细纲、四表防崩文写作、投稿前必查 A/B 双轨体检、每 10–20 万字阶段复盘“错题本”及纯净 DOCX/TXT 与建书清单导出。默认简体中文。不用于 ≤5 万字超短篇（用 webnovel-short-studio）、需产出书籍级读者设定集的传统出版长篇（用 story-world-architect / story-outline-architect / story-prose-writer）或短剧剧本（用 ai-drama-script-studio）。
 metadata:
-  version: "1.0.0"
+  version: "1.2.0"
 ---
 
 # 商业连载长篇网文创作室
